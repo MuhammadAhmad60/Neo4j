@@ -1,0 +1,432 @@
+{
+  "nodes": [
+    {
+      "id": "toyota1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "toyota1",
+        "model": "Camry",
+        "year": 2020,
+        "fuel_type": "Gasoline",
+        "price": 25000
+      }
+    },
+    {
+      "id": "toyota2",
+      "labels": ["Car"],
+      "properties": {
+        "id": "toyota2",
+        "model": "Prius",
+        "year": 2021,
+        "fuel_type": "Hybrid",
+        "price": 28000,
+        "battery_range": 25
+      }
+    },
+    {
+      "id": "tesla1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "tesla1",
+        "model": "Model 3",
+        "year": 2022,
+        "fuel_type": "Electric",
+        "price": 45000,
+        "battery_range": 353
+      }
+    },
+    {
+      "id": "nissan1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "nissan1",
+        "model": "Leaf",
+        "year": 2021,
+        "fuel_type": "Electric",
+        "price": 32000,
+        "battery_range": 226
+      }
+    },
+    {
+      "id": "bmw1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "bmw1",
+        "model": "i4",
+        "year": 2023,
+        "fuel_type": "Electric",
+        "price": 55000,
+        "battery_range": 301
+      }
+    },
+    {
+      "id": "chevrolet1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "chevrolet1",
+        "model": "Bolt EV",
+        "year": 2022,
+        "fuel_type": "Electric",
+        "price": 31000,
+        "battery_range": 259
+      }
+    },
+    {
+      "id": "hyundai1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "hyundai1",
+        "model": "Ioniq 5",
+        "year": 2023,
+        "fuel_type": "Electric",
+        "price": 47000,
+        "battery_range": 303
+      }
+    },
+    {
+      "id": "volkswagen1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "volkswagen1",
+        "model": "ID.4",
+        "year": 2022,
+        "fuel_type": "Electric",
+        "price": 41000,
+        "battery_range": 260
+      }
+    },
+    {
+      "id": "honda1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "honda1",
+        "model": "Civic",
+        "year": 2020,
+        "fuel_type": "Gasoline",
+        "price": 23000
+      }
+    },
+    {
+      "id": "ford1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "ford1",
+        "model": "Mustang",
+        "year": 2021,
+        "fuel_type": "Gasoline",
+        "price": 35000
+      }
+    },
+    {
+      "id": "audi1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "audi1",
+        "model": "A4",
+        "year": 2022,
+        "fuel_type": "Gasoline",
+        "price": 39000
+      }
+    },
+    {
+      "id": "mercedes1",
+      "labels": ["Car"],
+      "properties": {
+        "id": "mercedes1",
+        "model": "C-Class",
+        "year": 2023,
+        "fuel_type": "Diesel",
+        "price": 45000
+      }
+    },
+    {
+      "id": "toyota",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "toyota",
+        "name": "Toyota",
+        "country": "Japan"
+      }
+    },
+    {
+      "id": "tesla",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "tesla",
+        "name": "Tesla",
+        "country": "USA"
+      }
+    },
+    {
+      "id": "nissan",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "nissan",
+        "name": "Nissan",
+        "country": "Japan"
+      }
+    },
+    {
+      "id": "bmw",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "bmw",
+        "name": "BMW",
+        "country": "Germany"
+      }
+    },
+    {
+      "id": "chevrolet",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "chevrolet",
+        "name": "Chevrolet",
+        "country": "USA"
+      }
+    },
+    {
+      "id": "hyundai",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "hyundai",
+        "name": "Hyundai",
+        "country": "South Korea"
+      }
+    },
+    {
+      "id": "volkswagen",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "volkswagen",
+        "name": "Volkswagen",
+        "country": "Germany"
+      }
+    },
+    {
+      "id": "honda",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "honda",
+        "name": "Honda",
+        "country": "Japan"
+      }
+    },
+    {
+      "id": "ford",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "ford",
+        "name": "Ford",
+        "country": "USA"
+      }
+    },
+    {
+      "id": "mercedes",
+      "labels": ["Manufacturer"],
+      "properties": {
+        "id": "mercedes",
+        "name": "Mercedes-Benz",
+        "country": "Germany"
+      }
+    },
+    {
+      "id": "gasoline_engine",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "gasoline_engine",
+        "type": "Gasoline",
+        "horsepower": 200
+      }
+    },
+    {
+      "id": "hybrid_engine",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "hybrid_engine",
+        "type": "Hybrid",
+        "horsepower": 180,
+        "battery_range": 25
+      }
+    },
+    {
+      "id": "electric_motor",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "electric_motor",
+        "type": "Electric",
+        "horsepower": 300,
+        "battery_range": 200
+      }
+    },
+    {
+      "id": "high_range_electric",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "high_range_electric",
+        "type": "Electric",
+        "horsepower": 400,
+        "battery_range": 350
+      }
+    },
+    {
+      "id": "standard_electric",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "standard_electric",
+        "type": "Electric",
+        "horsepower": 250,
+        "battery_range": 250
+      }
+    },
+    {
+      "id": "diesel_engine",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "diesel_engine",
+        "type": "Diesel",
+        "horsepower": 220
+      }
+    },
+    {
+      "id": "low_range_electric",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "low_range_electric",
+        "type": "Electric",
+        "horsepower": 200,
+        "battery_range": 150
+      }
+    },
+    {
+      "id": "performance_gasoline",
+      "labels": ["Engine"],
+      "properties": {
+        "id": "performance_gasoline",
+        "type": "Gasoline",
+        "horsepower": 350
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "toyota1",
+      "end": "toyota",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "toyota2",
+      "end": "toyota",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "tesla1",
+      "end": "tesla",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "nissan1",
+      "end": "nissan",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "bmw1",
+      "end": "bmw",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "chevrolet1",
+      "end": "chevrolet",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "hyundai1",
+      "end": "hyundai",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "volkswagen1",
+      "end": "volkswagen",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "honda1",
+      "end": "honda",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "ford1",
+      "end": "ford",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "audi1",
+      "end": "audi",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "mercedes1",
+      "end": "mercedes",
+      "type": "MANUFACTURED_BY"
+    },
+    {
+      "start": "toyota1",
+      "end": "gasoline_engine",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "toyota2",
+      "end": "hybrid_engine",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "tesla1",
+      "end": "high_range_electric",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "nissan1",
+      "end": "standard_electric",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "bmw1",
+      "end": "high_range_electric",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "chevrolet1",
+      "end": "electric_motor",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "hyundai1",
+      "end": "high_range_electric",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "volkswagen1",
+      "end": "standard_electric",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "honda1",
+      "end": "gasoline_engine",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "ford1",
+      "end": "performance_gasoline",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "audi1",
+      "end": "gasoline_engine",
+      "type": "HAS_ENGINE"
+    },
+    {
+      "start": "mercedes1",
+      "end": "diesel_engine",
+      "type": "HAS_ENGINE"
+    }
+  ]
+}
